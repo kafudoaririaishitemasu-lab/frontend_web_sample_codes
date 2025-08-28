@@ -1,0 +1,114 @@
+body{
+    display: flex;
+}
+#leftdiv{
+    box-sizing: border-box;
+    width: 90px;
+    height: 800px;
+    background-color: whitesmoke;
+   aspect-ratio: 3/2;
+   
+}
+#leftdiv #instaicon{
+    font-size: 30px;
+    padding: 30px 30px ;
+   
+}
+#leftdiv #homeicon{
+    font-size: 25px;
+    padding: 30px 30px 10px 30px;
+}
+#leftdiv #searchicon{
+    font-size: 25px;
+    padding: 30px 30px 10px 32px;
+}
+#leftdiv #exploreicon{
+    font-size: 25px;
+    padding: 30px 30px 10px 30px;
+}
+#leftdiv #reelicon{
+    padding: 30px 30px 10px 30px;
+    height: 27px;
+    mix-blend-mode: darken;
+}
+#leftdiv #msgicon{
+    font-size: 25px;
+    padding: 30px 30px 10px 32px;
+}
+#leftdiv #notifyicon{
+    font-size: 25px;
+    padding: 30px 30px 10px 32px;
+}
+#leftdiv #posticon{
+    font-size: 25px;
+    padding: 30px 30px 10px 35px;
+}
+#leftdiv #accounticon{
+    height: 43px;
+    padding: 30px 30px 1px 32px;
+}
+#leftdiv #threadicon{
+    font-size: 25px;
+    padding: 65px 30px 10px 33px;
+}
+#leftdiv #menuicon{
+    font-size: 25px;
+    padding: 28px 23px 10px 35px;
+}
+/* middle work start */
+#middlediv{
+ 
+    width: 850px;
+    background-color: aquamarine;
+    margin-left: 17px;
+}
+#story-container{
+    display: flex;
+}
+#midupdiv{
+    height: 100px;
+    width: 850px;
+    background-color: beige;
+}
+#story-icon{
+    height: 90px;
+    display: block;
+    width: 70%;
+    height: 100%;
+    object-fit: cover;
+    clip-path: circle(42%);
+}
+#right-div{
+    width: 200px;
+    background-color: brown;
+}
+#story-container{
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    border: 1px solid rgb(204,204,204);
+    background-color: white;
+    padding: 2rem;
+    width: 90%;
+    grid-auto-flow: column;
+    grid-auto-columns: 5rem;
+    grid-gap: 2rem;
+}
+#story-container #content{
+    display: grid;
+    grid-gap:0.5rem;
+    margin: 0;
+    text-align: center;
+    position: relative;
+    cursor: pointer;
+    user-select: none;
+    transition: all 0.2s ease-in;
+}
+#story-container #content:hover{
+    transform: scale(1.1);
+}
+#img-container{
+    background: 
+    radial-gradient(rgba(0,0,0,0.15) 60%, transparent 0),
+    radial-gradient(white 65%, transparent 0),
+    linear-gradient(to top right , orange , deeppink);
+}

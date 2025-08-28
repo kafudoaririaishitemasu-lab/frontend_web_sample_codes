@@ -1,0 +1,42 @@
+.div
+{
+    
+    text-align: center;
+}
+body
+{
+    background-color: rgb(243, 146, 146);
+}
+#Horrorbutton
+{
+    height: 28px;
+    width: 60px;
+    margin: 10px 6px 10px 6px;
+    font-style: oblique;
+}
+#romanticbutton
+{
+    height: 28px;
+    width: 60px;
+    margin: 10px 6px 10px 6px;
+    font-style: oblique;
+}
+#actionbutton
+{
+    height: 28px;
+    width: 60px;
+    margin: 10px 6px 10px 6px;
+    font-style: oblique;
+}
+#comedybutton
+{
+    height: 28px;
+    width: 60px;
+    margin: 10px 6px 10px 6px;
+    font-style: oblique;
+}
+#header
+{
+    background-color: aliceblue;
+    
+}

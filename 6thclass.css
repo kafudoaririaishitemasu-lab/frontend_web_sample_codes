@@ -1,0 +1,19 @@
+body{
+    text-align: center;
+}
+i{
+    margin-top: 100px;
+    font-size: 80px;
+    text-align: center;
+    color: aqua;
+}
+#first{
+    height: 200px;
+    width: 300px;
+    background-color: rgb(214,34,110);
+}
+#second{
+    height: 200px;
+    width: 300px;
+    background-color: rgb(197,55,110);
+}

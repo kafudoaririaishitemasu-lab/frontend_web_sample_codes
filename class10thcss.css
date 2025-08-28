@@ -1,0 +1,20 @@
+.firstDiv{
+    height: 500px;
+    width: 500px;
+    display: flex;
+  
+    flex-grow: 1;
+    background-color: black;
+}
+.in1div{
+height: 200px;
+width: 100px;
+background-color: aquamarine;
+align-self:stretch ;
+flex-basis: 10%;
+}
+.in2div{
+    height: 200px;
+    width: 100px;
+    background-color: aqua;
+}

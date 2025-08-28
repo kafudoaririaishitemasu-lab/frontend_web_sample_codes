@@ -1,0 +1,36 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: cursive;
+
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+.parent{
+    height: 100%;
+    width: 100%;
+    background-color: aquamarine;
+    display: grid;
+    gap: 5px;
+    grid-template-columns: repeat(2,1fr);
+    grid-template-rows:repeat(3 , 1fr);
+}
+.first{
+    background-color: brown;
+    border: 2px solid black;
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    
+}
+.div1{
+    grid-column-start: 1;
+    grid-column-end: 3;
+}
+.div4{
+    grid-column-start: 1;
+    grid-column-end: 3;
+}

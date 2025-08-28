@@ -1,0 +1,29 @@
+.di1{
+    height: 100px;
+    width: 100px;
+    background-color: red;
+    position: absolute;
+    z-index: 3;
+}
+.di2{
+    height: 100px;
+    width: 100px;
+    background-color: yellow;
+    position: absolute;
+    left: 20px;
+    top: 20px;
+    
+}
+.di3{
+    height: 100px;
+    width: 100px;
+    background-color: blueviolet;
+    position: absolute;
+    left: 40px;
+    top: 40px;
+    z-index: 1;
+}
+.p{
+    
+    height: 2000px;
+}

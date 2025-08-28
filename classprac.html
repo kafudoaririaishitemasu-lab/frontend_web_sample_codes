@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .parent{
+            height: 900px;
+            width: 1000px;
+            display: flex;
+            justify-content: space-between;
+        }
+        .first{
+            width: 20%;
+            height: 20%;
+            background-color: aqua;
+            transition-property: all;
+            transition-duration: 2s;
+            transition-timing-function:ease-out;
+            transition-delay: 0s;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .seco{
+            width: 20%;
+            height: 20%;
+            background-color:beige;
+            transition-property: all;
+            transition-duration: 2s;
+            transition-timing-function:ease-out;
+            transition-delay: 0s;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .third{
+            width: 20%;
+            height: 20%;
+            background-color: rgb(182, 210, 21);
+            transition-property: all;
+            transition-duration: 2s;
+            transition-timing-function:ease-out;
+            transition-delay: 0s;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .fourth{
+            width: 20%;
+            height: 20%;
+            background-color: rgb(201, 12, 18);
+            transition-property: all;
+            transition-duration: 2s;
+            transition-timing-function:ease-out;
+            transition-delay: 0s;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .first:hover{
+            width: 20%;
+            height: 20%;
+            background-color: rgb(201, 12, 18);
+            transform: rotate(360deg);
+        }
+        .seco:hover{
+            width: 20%;
+            height: 20%;
+            background-color: beige;
+            transform: scaleX(2); 
+        }
+        .third:hover{
+            width: 20%;
+            height: 20%;
+            background-color: aqua;
+            transform: skew(45deg); 
+        }
+        .fourth:hover{
+            width: 20%;
+            height: 20%;
+            background-color: rgb(182, 210, 21);
+            transform: translate(200px , 200px);
+        }
+    </style>
+</head>
+<body>
+    <div class="parent">
+        <div class="first">
+            <p>FIRST</p>
+        </div>
+        <div class="seco">
+            <p>SECOND</p>
+        </div>
+        <div class="third">
+            <p>THIRD</p>
+        </div>
+        <div class="fourth">
+            <p>FOURTH</p>
+        </div>
+    </div>
+</body>
+</html>

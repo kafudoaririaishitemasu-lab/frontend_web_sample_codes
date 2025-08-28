@@ -1,0 +1,197 @@
+.firstdiv{
+    height: 200px;
+    display: flex;
+    box-sizing: border-box;
+}
+.infirst{
+    height: 200px;
+    width: 530px;
+    border-top: 3px solid black;
+    border-left: 3px solid black;
+    border-right: 3px solid black;
+    border-bottom: 3px solid black;
+    background-color: rgb(177 177 188);
+    box-sizing: border-box;
+}
+.insec{
+    height: 200px;
+    width: 530px;
+    border-top: 3px solid black;
+    border-right: 3px solid black;
+    border-bottom: 3px solid black;
+    background-color: rgb(177 177 188);
+    box-sizing: border-box;
+}
+.inthir{
+    height: 200px;
+    width: 530px;
+    border-top: 3px solid black;
+    border-right: 3px solid black;
+    border-bottom: 3px solid black;
+    background-color: rgb(177 177 188);
+    box-sizing: border-box;
+
+}
+.seconddiv{
+    display: flex;
+    height: 300px;
+    box-sizing: border-box;
+}
+.rightdiv{
+    height: 300px;
+    box-sizing: border-box;
+
+}
+.insecfirst{
+    height: 150px;
+    width: 750px;
+    border-right: 3px solid black;
+    border-left: 3px solid black;
+    border-bottom: 3px solid black;
+    background-color: rgb(177 177 188);
+    box-sizing: border-box;
+}
+.insecsec{
+    height: 150px;
+    width: 750px;
+    border-right: 3px solid black;
+    border-left: 3px solid black;
+    border-bottom: 3px solid black;
+    background-color: rgb(177 177 188);
+    box-sizing: border-box;
+}
+.leftdiv{
+    height: 300px;
+    width: 834px;
+    background-color: rgb(177 177 188);
+    border-bottom: 3px solid black;
+    border-right: 3px solid black;
+    box-sizing: border-box;
+}
+.thirddiv{
+    display: flex;
+    height: 300px;
+    box-sizing: border-box;
+}
+.thirdright{
+    height: 300px;
+    box-sizing: border-box;
+}
+.thirfirst{
+    height: 150px;
+    width: 450px;
+    background-color: rgb(177 177 188);
+    border-bottom: 3px solid black;
+    border-right: 3px solid black;
+    border-left: 3px solid black;
+    box-sizing: border-box;
+
+}
+.thirsec{
+    height: 150px;
+    width: 450px;
+    background-color: rgb(177 177 188);
+    border-bottom: 3px solid black;
+    border-right: 3px solid black;
+    border-left: 3px solid black;
+    box-sizing: border-box;
+
+}
+.middlediv{
+    height: 300px;
+    width: 600px;
+    display: flex;
+    box-sizing: border-box;
+}
+.midfirst{
+    height: 300px;
+    width: 300px;
+    background-color: rgb(177 177 188);
+    border-right: 3px solid black;
+    border-bottom: 3px solid black;
+    box-sizing: border-box;
+
+}
+.midsec{
+    height: 300px;
+    width: 300px;
+    background-color: rgb(177 177 188);
+    border-right: 3px solid black;
+    border-bottom: 3px solid black;
+    box-sizing: border-box;
+
+}
+.thirightdiv{
+    height: 300px;
+    box-sizing: border-box;
+}
+.thifirdiv{
+    height: 100px;
+    width: 534px;
+    background-color: rgb(177 177 188);
+    border-right: 3px solid black;
+    border-bottom: 3px solid black;
+    box-sizing: border-box;
+
+}
+.thisecdiv{
+    height: 100px;
+    width: 534px;
+    background-color: rgb(177 177 188);
+    border-right: 3px solid black;
+    border-bottom: 3px solid black;
+    box-sizing: border-box;
+
+}
+.thithidiv{
+    height: 100px;
+    width: 534px;
+    background-color: rgb(177 177 188);
+    border-right: 3px solid black;
+    border-bottom: 3px solid black;
+    box-sizing: border-box;
+}
+.fourthdiv{
+    display: flex;
+    box-sizing: border-box;
+}
+.fourthleftdiv{
+    height: 300px;
+    width: 50%;
+    box-sizing: border-box;
+}
+.fourfir{
+    height: 150px;
+    background-color: rgb(177 177 188);
+    border-right: 3px solid black;
+    border-bottom: 3px solid black;
+    border-left: 3px solid black;
+    box-sizing: border-box;
+}
+.foursec{
+    height: 150px;
+    background-color: rgb(177 177 188);
+    border-right: 3px solid black;
+    border-bottom: 3px solid black;
+    border-left: 3px solid black;
+    box-sizing: border-box;
+}
+.fourthrightdiv{
+    height: 300px;
+    width: 50%;
+    box-sizing: border-box;
+}
+.rightfir{
+    height: 150px;
+    background-color: rgb(177 177 188);
+    border-right: 3px solid black;
+    border-bottom: 3px solid black;
+    box-sizing: border-box;
+}
+.rightsec{
+    height: 150px;
+    background-color: rgb(177 177 188);
+    border-right: 3px solid black;
+    border-bottom: 3px solid black;
+    box-sizing: border-box;
+}

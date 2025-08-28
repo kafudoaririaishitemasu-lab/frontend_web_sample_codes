@@ -1,0 +1,21 @@
+.header
+{
+    text-align: center;
+   background-color: whitesmoke;
+    font-style: oblique;
+    box-shadow: 10px;
+}
+.background
+{
+    animation: cubic-bezier(0.165, 0.84, 0.44, 1) 1s 0.5s;
+}
+.button
+{
+    background-color: black;
+    color: white;
+  
+}
+.but{
+    display: flex;
+    justify-content: center;
+}

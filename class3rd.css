@@ -1,0 +1,16 @@
+body{
+ background-color: aliceblue;
+}
+div{
+    height: 100px;
+    width: 100px;
+    background-color: rgb(30, 234, 51);
+    border: 5px dashed black;
+    margin: 4px;
+    padding: 3% 3% 3% 3%;
+    border-top-left-radius: 20%;
+    border-bottom-right-radius: 20%;
+}
+h3{
+    text-align: center;
+}
